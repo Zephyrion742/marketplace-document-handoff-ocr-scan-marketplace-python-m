@@ -1,0 +1,19 @@
+# marketplace-document-handoff-ocr-scan-marketplace-python-m
+
+> OCR scanned seller documents and search them during marketplace order handoff.
+
+## What this repository proves
+
+User outcome: Turn scanned seller PDFs into order-scoped search results with an explicit buyer handoff state.
+Use case: marketplace document OCR
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, pdf.ocr, pdf.job.get, vector.collection.create, vector.upsert, vector.query
+Runnable entry points: see README.md
+Verification sources: `tests/test_order_handoff.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
